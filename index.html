@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4efe5">
+  <meta name="description" content="Um convite especial para celebrar os 18 anos de Mavi.">
+  <title>Mavi's 18th — Um convite especial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Italiana&family=La+Belle+Aurore&display=swap" rel="stylesheet">
+  <style>
+*{box-sizing:border-box}
+:root{--paper:#f4efe5;--paper2:#ebe3d5;--ink:#211f1c;--red:#a52e3b;--wine:#681f31;--muted:#857b6e;--line:#cfc4b3;--green:#59684c}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;overflow-x:hidden}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:10;opacity:.11;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}.section-pad{padding-left:8.5vw;padding-right:8.5vw}.topbar{height:64px;padding:0 5vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);font:11px "DM Mono",monospace;letter-spacing:.1em;position:relative;z-index:2}.wordmark{font-weight:500;letter-spacing:.16em}.wordmark span{color:var(--red)}.topbar-note{color:var(--muted)}.topbar-link{border-bottom:1px solid var(--red);padding-bottom:5px}.topbar-link span{color:var(--red)}
+.hero{min-height:790px;height:calc(100svh - 64px);max-height:960px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero-kicker,.eyebrow,.section-index,.event-card-top,.event-card-bottom,.date-month,.date-year,.event-meta span,.text-link,.countdown>div span,.upload-note,.rsvp-section label,.form-note,.footer-top,.footer-bottom{font:10px "DM Mono",monospace;letter-spacing:.14em}
+.hero-kicker{color:var(--muted);margin-bottom:32px}.tiny-star{color:var(--red);padding:0 9px}
+.hero-title-wrap{width:min(800px,80vw);position:relative;z-index:1}.script-word{font:clamp(35px,5vw,66px) "La Belle Aurore",cursive;color:var(--red);margin:0 0 -20px 9%;transform:rotate(-7deg);position:relative;z-index:2}
+.hero-title{font:clamp(110px,23vw,270px)/.82 "Italiana",serif;letter-spacing:-.07em;color:var(--red);margin:0;text-align:center}
+.title-asterisk{font:clamp(25px,5vw,55px) "DM Sans";vertical-align:top;letter-spacing:0;margin-left:12px}
+.hero-bottomline{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:20px}.hero-eighteen{font:clamp(70px,12vw,125px)/.8 "Italiana",serif}.hero-years{font:9px/1.45 "DM Mono",monospace;letter-spacing:.14em}.hero-script{font:clamp(22px,3vw,36px)/.9 "La Belle Aurore",cursive;color:var(--red);margin-left:35px;transform:rotate(-5deg)}
+.hero-sticker{position:absolute;right:12%;top:17%;width:clamp(90px,14vw,155px);transform:rotate(12deg);animation:float 5s ease-in-out infinite}.hero-sticker svg{width:100%}
+.hero-camera{position:absolute;left:8%;bottom:12%;width:180px;height:125px;background:#292a28;border-radius:15px;transform:rotate(-12deg);box-shadow:8px 10px 0 #d5cabb,0 20px 30px #332b251c}
+.camera-flash{position:absolute;top:15px;left:18px;width:26px;height:15px;background:#d7d4ca;border-radius:3px}.camera-lens{position:absolute;width:75px;height:75px;border:7px solid #aaa89e;border-radius:50%;left:52px;top:27px;background:#333;display:grid;place-items:center}.camera-lens div{width:39px;height:39px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#819092,#202a2d 60%,#090b0c);border:3px solid #6f7775}.camera-label{position:absolute;bottom:9px;left:12px;color:#ddd;font:6px "DM Mono";letter-spacing:.12em}.camera-button{position:absolute;right:16px;top:22px;width:13px;height:13px;background:var(--red);border-radius:50%;box-shadow:0 0 0 3px #888}
+.hero-pearl{position:absolute;width:24px;height:24px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff 0,#eee8df 40%,#c8beb0 100%);box-shadow:2px 4px 7px #5143332b}.pearl-one{right:15%;bottom:22%}.pearl-two{left:27%;top:21%;width:14px;height:14px}.pearl-three{right:28%;top:33%;width:10px;height:10px}
+.scroll-cue{position:absolute;bottom:28px;display:flex;gap:14px;align-items:center;font:9px "DM Mono";letter-spacing:.13em;color:var(--muted)}.scroll-cue b{font-size:17px;color:var(--red);font-weight:400}
+.intro{padding-top:130px;padding-bottom:145px;position:relative}.section-index{color:var(--red);border-bottom:1px solid var(--line);padding-bottom:13px}.intro-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:9%;padding-top:70px;align-items:center}.eyebrow{color:var(--red);margin:0 0 22px}
+h2{font:clamp(48px,7vw,92px)/.95 "Italiana",serif;letter-spacing:-.035em;font-weight:400;margin:0}h2 em,.event-info h3 em,.countdown-heading h2 em,.memories-heading h2 em,.rsvp-inner h2 em{font-family:"La Belle Aurore",cursive;color:var(--red);font-weight:400}
+.intro-copy{max-width:390px;position:relative;padding-top:35px}.large-quote{font:100px/.5 "Italiana",serif;color:var(--red)}.intro-copy p{font:17px/1.8 "DM Sans";color:#554e45}.signature{display:block;text-align:right;font:29px "La Belle Aurore";color:var(--red);margin-top:28px}
+.ribbon{position:absolute;right:-45px;bottom:30px;width:220px;height:45px;transform:rotate(-20deg);opacity:.8}.ribbon:before,.ribbon:after{content:"";position:absolute;top:0;width:50%;height:100%;background:var(--red);clip-path:polygon(0 0,100% 0,83% 50%,100% 100%,0 100%)}.ribbon:after{right:0;transform:scaleX(-1)}
+.event{padding-top:50px;padding-bottom:140px;background:var(--paper2)}.event-card{margin:55px auto 0;max-width:1000px;border:1px solid #bdb09d;padding:22px 30px 20px;position:relative;background:#f6f1e8}.event-card:before{content:"";position:absolute;inset:7px;border:1px solid #d9cdbd;pointer-events:none}
+.event-card-top,.event-card-bottom{display:flex;justify-content:space-between;color:var(--muted);font-size:8px;position:relative;z-index:1}.event-main{display:grid;grid-template-columns:.8fr 1.2fr;align-items:center;gap:10%;padding:65px 9%}.event-date{display:flex;flex-direction:column;align-items:center;border-right:1px solid var(--line);padding-right:20%}.date-month{color:var(--red)}.event-date strong{font:clamp(110px,17vw,190px)/.95 "Italiana";color:var(--red);font-weight:400;letter-spacing:-.08em}.date-year{color:var(--muted);font-size:9px}
+.event-info h3{font:clamp(43px,6vw,70px)/.95 "Italiana";font-weight:400;margin:0 0 30px}.event-meta{display:flex;gap:26px;flex-wrap:wrap}.event-meta p{font:14px "DM Sans";margin:0}.event-meta span{display:block;font-size:8px;color:var(--muted);margin-bottom:7px}.text-link{display:inline-block;margin-top:30px;border-bottom:1px solid var(--red);padding-bottom:8px;color:var(--red)}.text-link b{margin-left:12px}
+.countdown-section{padding-top:120px;padding-bottom:135px;position:relative;overflow:hidden}.countdown-heading{display:flex;justify-content:space-between;align-items:end;margin-top:55px}.countdown-heading p{font:14px/1.7 "DM Sans";color:var(--muted);margin:0 8% 8px 0}.countdown{display:flex;align-items:center;justify-content:space-between;max-width:780px;margin:70px auto 0}.countdown>div{display:flex;flex-direction:column;align-items:center;gap:12px}.countdown>div strong{font:clamp(45px,8vw,90px)/1 "Italiana";color:var(--red);font-weight:400;font-variant-numeric:tabular-nums}.countdown>div span{color:var(--muted);font-size:8px}.countdown>i{font:40px "Italiana";color:#b8aa98;font-style:normal;transform:translateY(-10px)}.countdown-decoration{display:none!important}
+.memories{padding-top:90px;padding-bottom:145px;background:#e9e0d2}.memories-heading{display:flex;align-items:end;justify-content:space-between;margin-top:55px}.memories-heading p{max-width:220px;font:13px/1.7 "DM Sans";color:var(--muted);margin:0 8% 5px 0}.memory-grid{display:grid;grid-template-columns:1fr .82fr 1fr;gap:28px;align-items:center;margin-top:65px}.memory-photo{height:330px;background:#f8f4eb;border:10px solid #f8f4eb;box-shadow:0 9px 25px #40382d20;position:relative;display:flex;align-items:center;justify-content:center;cursor:default;overflow:hidden;transition:transform .3s}.photo-one{transform:rotate(-4deg)}.photo-two{height:380px;transform:rotate(2deg)}.photo-three{transform:rotate(-2deg)}.memory-photo:hover{transform:rotate(0) translateY(-7px)}.photo-placeholder{display:flex;flex-direction:column;align-items:center;gap:9px;color:#b6aa98}.photo-placeholder b{font:40px "Italiana";font-weight:400;border:1px solid #cfc4b3;width:50px;height:50px;border-radius:50%;display:grid;place-items:center}.photo-placeholder small{font:8px "DM Mono";letter-spacing:.12em}.memory-photo:has(img) .photo-placeholder{display:none}.memory-photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.photo-caption{position:absolute;bottom:0;left:0;right:0;background:#f8f4eb;padding:9px 5px;text-align:center;font:17px "La Belle Aurore";color:var(--red)}.upload-note{text-align:center;color:var(--muted);font-size:8px;margin-top:42px}
+.rsvp-section{padding-top:110px;padding-bottom:125px;background:var(--wine);color:var(--paper);position:relative;overflow:hidden}.rsvp-section .section-index{color:#e8b9b6;border-color:#986474}.rsvp-inner{max-width:570px;margin:70px auto 0;text-align:center;position:relative}.rsvp-inner .eyebrow{color:#e9b6b2}.rsvp-inner h2{font-size:clamp(60px,9vw,100px)}.rsvp-inner h2 em{color:#e9a4a4}.rsvp-copy{font:14px/1.8 "DM Sans";color:#e0c9c5;max-width:390px;margin:25px auto 40px}
+#rsvp-form{display:flex;flex-direction:column;text-align:left;gap:10px}#rsvp-form label{color:#e9b6b2;margin-top:13px}#rsvp-form input,#rsvp-form select{width:100%;padding:16px 14px;background:#ffffff12;border:1px solid #b78b91;color:var(--paper);font:14px "DM Sans";border-radius:0;outline:none}#rsvp-form input::placeholder{color:#d2b9b8}#rsvp-form select option{color:var(--ink)}.rsvp-button{margin-top:18px;padding:17px;background:var(--paper);border:0;color:var(--wine);font:10px "DM Mono";letter-spacing:.14em;cursor:pointer}.rsvp-button span{margin-left:12px}.form-note{text-align:center;color:#d2b9b8;font-size:8px;line-height:1.6;margin-top:13px}.rsvp-decoration{position:absolute;right:-100px;top:-100px;font:190px "Italiana";color:#ffffff0c}
+.footer{padding:30px 5vw 25px;background:var(--paper)}.footer-top,.footer-bottom{display:flex;justify-content:space-between;color:var(--muted);font-size:8px}.footer-script{text-align:center;font:36px "La Belle Aurore";color:var(--red);margin:30px 0}.footer-bottom{border-top:1px solid var(--line);padding-top:17px}
+@keyframes float{0%,100%{transform:rotate(12deg) translateY(0)}50%{transform:rotate(8deg) translateY(-12px)}}
+
+@media(max-width:900px){
+ .hero{min-height:690px}.hero-camera{transform:rotate(-12deg) scale(.8);transform-origin:left bottom;left:5%}.hero-sticker{right:7%}
+ .section-pad{padding-left:6vw;padding-right:6vw}.intro{padding-top:100px;padding-bottom:110px}
+ .event-main{padding:55px 5%;gap:7%}.event-date{padding-right:12%}
+ .countdown-section{padding-top:90px;padding-bottom:100px}
+ .memory-grid{gap:18px}.memory-photo{height:280px}.photo-two{height:330px}
+}
+@media(max-width:700px){
+ html,body{width:100%;max-width:100%;overflow-x:hidden}
+ .topbar{height:55px;padding:0 4vw;font-size:8px}.topbar-note{font-size:7px}
+ .hero{height:auto;min-height:690px;max-height:none;padding-top:100px;padding-bottom:100px}
+ .hero-kicker{font-size:8px;text-align:center;margin-bottom:35px}
+ .hero-title-wrap{width:94vw}.script-word{font-size:36px;margin-left:7%;margin-bottom:-10px}
+ .hero-title{font-size:clamp(90px,25vw,160px)}
+ .hero-bottomline{gap:10px}.hero-eighteen{font-size:78px}.hero-years{font-size:7px}.hero-script{font-size:23px;margin-left:10px}
+ .hero-sticker{width:85px;right:5%;top:12%}.hero-camera{width:130px;height:90px;transform:rotate(-12deg) scale(.72);transform-origin:left bottom;left:4%;bottom:12%}
+ .camera-lens{transform:scale(.8);transform-origin:top left}.scroll-cue{bottom:20px;font-size:7px}
+ .section-pad{padding-left:7vw;padding-right:7vw}
+ .intro{padding-top:80px;padding-bottom:90px}.intro-grid{grid-template-columns:1fr;gap:35px;padding-top:45px}.intro h2{font-size:clamp(54px,13vw,72px)}.intro-copy{padding-top:5px}.intro-copy p{font-size:15px}.ribbon{width:130px;right:-35px;bottom:5px}
+ .event{padding-top:40px;padding-bottom:90px}.event-card{margin-top:35px;padding:17px 14px}.event-card-top,.event-card-bottom{font-size:6px;letter-spacing:.08em}.event-main{grid-template-columns:.7fr 1.3fr;padding:42px 3%;gap:6%}.event-date{padding-right:12%}.event-date strong{font-size:clamp(82px,22vw,115px)}.date-month,.date-year{font-size:7px}.event-info h3{font-size:clamp(32px,9vw,43px);margin-bottom:20px}.event-meta{gap:13px}.event-meta p{font-size:11px}.event-meta span{font-size:7px}.text-link{font-size:8px;margin-top:22px}
+ .countdown-section{padding-top:75px;padding-bottom:85px}.countdown-heading{display:block;margin-top:40px}.countdown-heading h2{font-size:62px}.countdown-heading p{margin:22px 0 0}.countdown{margin-top:55px;gap:5px}.countdown>div strong{font-size:clamp(35px,10vw,58px)}.countdown>div span{font-size:6px}.countdown>i{font-size:24px}
+ .memories{padding-top:75px;padding-bottom:95px}.memories-heading{display:block;margin-top:45px}.memories-heading h2{font-size:62px}.memories-heading p{margin:22px 0 0}.memory-grid{grid-template-columns:1fr 1fr;gap:17px;margin-top:45px}.memory-photo{height:235px;border-width:7px}.photo-two{height:270px;grid-column:span 2;width:68%;justify-self:center;grid-row:1}.photo-one{grid-column:1;grid-row:2}.photo-three{grid-column:2;grid-row:2}.photo-caption{font-size:14px;padding:7px 2px}.upload-note{font-size:7px;line-height:1.7}
+ .rsvp-section{padding-top:75px;padding-bottom:90px}.rsvp-inner{margin-top:55px}.rsvp-inner h2{font-size:72px}.rsvp-decoration{right:-20px;top:-75px;font-size:110px;opacity:.6}
+}
+@media(max-width:700px){
+ html,body{width:100%;max-width:100%;overflow-x:hidden}
+ .countdown{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:42px;width:100%}
+ .countdown>i{display:none}
+ .countdown>div{min-width:0;gap:8px}
+ .countdown>div strong{font-size:clamp(32px,9vw,54px);letter-spacing:-.04em}
+ .countdown>div span{font-size:7px;letter-spacing:.08em}
+ .event-card{width:100%;max-width:100%}
+ .event-main{min-width:0}
+ .event-info h3{font-size:clamp(32px,9vw,43px)}
+ .memory-grid{width:100%;gap:12px}
+ .memory-photo{min-width:0;height:clamp(175px,54vw,235px)}
+ .photo-two{height:clamp(205px,62vw,270px);width:72%}
+ .memory-photo img{object-fit:cover}
+ .rsvp-decoration{display:none}
+ img{max-width:100%}
+}
+@media(max-width:390px){
+ .section-pad{padding-left:5vw;padding-right:5vw}
+ .countdown{gap:8px}
+ .countdown>div strong{font-size:clamp(28px,8.5vw,36px)}
+ .countdown>div span{font-size:6px}
+ .memory-grid{gap:9px}
+ .memory-photo{height:170px;border-width:6px}
+ .photo-two{height:195px;width:78%}
+ .photo-caption{font-size:12px}
+ .event-main{padding:38px 3%}
+ .event-date strong{font-size:82px}
+ .event-info h3{font-size:31px}
+}
+@media(max-width:340px){
+ .countdown{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:20px}
+ .countdown>div strong{font-size:36px}
+ .memory-grid{grid-template-columns:1fr}
+ .photo-two,.photo-one,.photo-three{grid-column:1;grid-row:auto;width:82%;justify-self:center;height:210px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+  
+  
+/* ==========================================
+   POLAROIDS - ESTILO, MOVIMENTO E RESPONSIVIDADE
+   ========================================== */
+
+/* Grade das fotografias */
+.memory-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    align-items: center !important;
+    justify-items: center !important;
+    gap: clamp(16px, 3vw, 35px) !important;
+    width: 100% !important;
+    max-width: 1150px !important;
+    margin: 65px auto 0 !important;
+}
+
+/* Todas as polaroids com o mesmo formato */
+.memory-photo,
+.memory-photo.photo-one,
+.memory-photo.photo-two,
+.memory-photo.photo-three {
+    position: relative !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: 355px !important;
+    height: auto !important;
+    aspect-ratio: 0.73 / 1 !important;
+    box-sizing: border-box !important;
+
+    background: #f8f4eb !important;
+    border: 10px solid #f8f4eb !important;
+    box-shadow: 0 9px 25px #40382d20 !important;
+
+    overflow: hidden !important;
+    cursor: pointer !important;
+    touch-action: manipulation;
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease !important;
+}
+
+/* Inclinação inicial de cada fotografia */
+.memory-photo.photo-one {
+    transform: rotate(-4deg) !important;
+}
+
+.memory-photo.photo-two {
+    transform: rotate(2deg) !important;
+}
+
+.memory-photo.photo-three {
+    transform: rotate(-2deg) !important;
+}
+
+/* Fotografias inteiras, sem cortes */
+.memory-photo img {
+    position: absolute !important;
+    inset: 0 !important;
+    display: block !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    object-fit: contain !important;
+    object-position: center !important;
+
+    padding: 8px 8px 55px !important;
+    box-sizing: border-box !important;
+    background: #f8f4eb !important;
+
+    transition: transform 0.4s ease !important;
+}
+
+/* Legendas */
+.memory-photo .photo-caption {
+    position: absolute !important;
+    z-index: 2 !important;
+
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+
+    min-height: 48px !important;
+    padding: 7px 4px !important;
+
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+
+    background: #f8f4eb !important;
+    color: var(--red) !important;
+
+    font: 17px "La Belle Aurore", cursive !important;
+    text-align: center !important;
+}
+
+/* Movimento ao passar o mouse */
+@media (hover: hover) and (pointer: fine) {
+    .memory-photo:hover {
+        transform: rotate(0deg) translateY(-12px) scale(1.035) !important;
+        box-shadow: 0 18px 32px #40382d35 !important;
+        z-index: 5 !important;
+    }
+
+    .memory-photo:hover img {
+        transform: scale(1.025) !important;
+    }
+}
+
+/* Movimento ao tocar com o dedo */
+.memory-photo:active {
+    transform: rotate(0deg) scale(0.96) !important;
+    box-shadow: 0 4px 12px #40382d35 !important;
+    z-index: 5 !important;
+}
+
+.memory-photo:active img {
+    transform: scale(1.02) !important;
+}
+@media (max-width: 700px) {
+    .memory-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 20px 14px !important;
+    }
+
+    /* Foto centralizada na primeira linha */
+    .memory-photo.photo-two {
+        grid-column: 1 / -1 !important;
+        grid-row: 1 !important;
+        width: 52% !important;
+        justify-self: center !important;
+    }
+
+    /* Duas fotos na segunda linha */
+    .memory-photo.photo-one {
+        grid-column: 1 !important;
+        grid-row: 2 !important;
+        width: 100% !important;
+    }
+
+    .memory-photo.photo-three {
+        grid-column: 2 !important;
+        grid-row: 2 !important;
+        width: 100% !important;
+    }
+}
+  
+  
+  </style>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#top">MAVI <span>✳</span> 18</a>
+    <span class="topbar-note">19 DEZEMBRO 2026 · NATAL, RN</span>
+    <a class="topbar-link" href="#rsvp">RSVP <span>↗</span></a>
+  </header>
+  <main id="top">
+    <section class="hero section-pad">
+      <div class="hero-kicker"><span class="tiny-star">✳</span> YOU'RE INVITED TO A SPECIAL NIGHT <span class="tiny-star">✳</span></div>
+      <div class="hero-title-wrap">
+        <p class="script-word">the beginning of</p>
+        <h1 class="hero-title">MAVI<span class="title-asterisk">✳</span></h1>
+        <div class="hero-bottomline">
+          <span class="hero-eighteen">18</span>
+          <span class="hero-years">YEARS<br>OF MAGIC<br>& MEMORIES</span>
+          <span class="hero-script">e agora,<br>um novo capítulo.</span>
+        </div>
+      </div>
+      <div class="hero-sticker sticker-cherry" aria-label="Ilustração de cerejas">
+        <svg viewBox="0 0 150 150" role="img" aria-hidden="true">
+          <path d="M72 70 C78 42 87 21 111 11 M77 67 C58 38 35 29 22 17" fill="none" stroke="#526747" stroke-width="3" stroke-linecap="round"/>
+          <path d="M102 13 C117 3 131 8 137 17 C121 25 109 24 102 13Z" fill="#6d8154"/>
+          <path d="M19 16 C29 5 43 7 50 17 C37 25 26 24 19 16Z" fill="#718657"/>
+          <circle cx="61" cy="91" r="31" fill="#9f2638"/>
+          <circle cx="111" cy="91" r="29" fill="#7f1e31"/>
+          <ellipse cx="51" cy="80" rx="7" ry="12" fill="#d76b70" opacity=".75" transform="rotate(28 51 80)"/>
+          <ellipse cx="102" cy="80" rx="6" ry="10" fill="#c95c68" opacity=".7" transform="rotate(28 102 80)"/>
+        </svg>
+      </div>
+      <div class="hero-camera" aria-hidden="true">
+        <div class="camera-flash"></div><div class="camera-lens"><div></div></div>
+        <div class="camera-label">MEMORY<br>MAKER 2008—2026</div>
+        <div class="camera-button"></div>
+      </div>
+      <div class="hero-pearl pearl-one"></div><div class="hero-pearl pearl-two"></div><div class="hero-pearl pearl-three"></div>
+      <a class="scroll-cue" href="#details"><span>SCROLL TO EXPLORE</span><b>↓</b></a>
+    </section>
+    <section class="intro section-pad" id="details">
+      <div class="section-index">01 / THE INVITATION</div>
+      <div class="intro-grid">
+        <div>
+          <p class="eyebrow">UMA DATA, MUITAS MEMÓRIAS</p>
+          <h2>Dezoito anos.<br><em>Uma noite</em><br>para lembrar.</h2>
+        </div>
+        <div class="intro-copy">
+          <span class="large-quote">“</span>
+          <p>Tem momentos que merecem sair da galeria do celular e virar lembrança de verdade. Quero celebrar esse novo capítulo ao lado de pessoas especiais. E você faz parte disso.</p>
+          <span class="signature">com carinho, Mavi ♡</span>
+        </div>
+      </div>
+      <div class="ribbon" aria-hidden="true"><span></span></div>
+    </section>
+    <section class="event section-pad">
+      <div class="section-index">02 / SAVE THE DATE</div>
+      <div class="event-card">
+        <div class="event-card-top"><span>AN EVENING TO REMEMBER</span><span>EST. 2008 · CHAPTER 18</span></div>
+        <div class="event-main">
+          <div class="event-date">
+            <span class="date-month">DEZEMBRO</span>
+            <strong>19</strong>
+            <span class="date-year">SÁBADO · 2026</span>
+          </div>
+          <div class="event-info">
+            <p class="eyebrow">LET'S CELEBRATE</p>
+            <h3>Mavi's<br><em>18th birthday</em></h3>
+            <div class="event-meta">
+              <p><span>HORÁRIO</span>19H</p>
+              <p><span>LOCAL</span>GREEN NOOK</p>
+              <p><span>CIDADE</span>NATAL · RN</p>
+            </div>
+            <a class="text-link" href="https://www.google.com/maps/search/?api=1&query=Green+Nook+Natal+RN" target="_blank" rel="noopener">VER LOCALIZAÇÃO <b>↗</b></a>
+          </div>
+        </div>
+        <div class="event-card-bottom"><span>GOOD PEOPLE · GOOD MUSIC · GOOD MEMORIES</span><span>19.12.26</span></div>
+      </div>
+    </section>
+    <section class="countdown-section section-pad">
+      <div class="section-index">03 / THE COUNTDOWN</div>
+      <div class="countdown-heading">
+        <h2>O encontro está<br><em>chegando...</em></h2>
+        <p>Marque na agenda.<br>A gente se vê em breve!</p>
+      </div>
+      <div class="countdown" aria-label="Contagem regressiva">
+        <div><strong id="days">00</strong><span>DIAS</span></div>
+        <i>:</i>
+        <div><strong id="hours">00</strong><span>HORAS</span></div>
+        <i>:</i>
+        <div><strong id="minutes">00</strong><span>MINUTOS</span></div>
+        <i>:</i>
+        <div><strong id="seconds">00</strong><span>SEGUNDOS</span></div>
+      </div>
+    </section>
+    <section class="memories section-pad">
+      <div class="section-index">04 / LITTLE TIME CAPSULE</div>
+      <div class="memories-heading">
+        <h2>18 anos em<br><em>alguns cliques.</em></h2>
+        <p>Um espaço para guardar um pouquinho da história antes da festa.</p>
+      </div>
+      <!-- Para adicionar ou trocar fotos, edite este HTML e coloque uma tag img em cada quadro. Visitantes não têm controles de envio. -->
+      <div class="memory-grid">
+        <figure class="memory-photo photo-one">
+          <span class="photo-placeholder"><b>✳</b><small>PHOTO ARCHIVE</small></span>
+          <img src="fotos/mavi1.jpg.jpeg" alt="Mavi em um momento especial"> 
+          <figcaption class="photo-caption">little moments, big memories</figcaption>
+        </figure>
+        <figure class="memory-photo photo-two">
+          <span class="photo-placeholder"><b>✳</b><small>PHOTO ARCHIVE</small></span>
+          <img src="fotos/mavi2.jpg.jpeg" alt="Uma lembrança especial">
+          <figcaption class="photo-caption">somewhere in the archives</figcaption>
+        </figure>
+        <figure class="memory-photo photo-three">
+          <span class="photo-placeholder"><b>✳</b><small>PHOTO ARCHIVE</small></span>
+          <img src="fotos/mavi3.jpg.jpeg" alt="Mais uma lembrança">
+          <figcaption class="photo-caption">to be continued...</figcaption>
+        </figure>
+      </div>
+      <p class="upload-note">MEMÓRIAS SELECIONADAS COM CARINHO.</p>
+    </section>
+    <section class="rsvp-section section-pad" id="rsvp">
+      <div class="section-index">05 / THE MOST IMPORTANT PART</div>
+      <div class="rsvp-inner">
+        <div class="rsvp-decoration" aria-hidden="true">♡</div>
+        <p class="eyebrow">YOUR PRESENCE IS THE PRESENT</p>
+        <h2>Você vem<br><em>comemorar?</em></h2>
+        <p class="rsvp-copy">Vai ser muito especial ter você comigo nessa noite. Confirme sua presença abaixo!</p>
+        <form id="rsvp-form">
+          <label for="guest-name">SEU NOME</label>
+          <input id="guest-name" name="name" type="text" placeholder="Como podemos te chamar?" required>
+          <label for="guest-status">VOCÊ VAI?</label>
+          <select id="guest-status" name="status" required>
+            <option value="" disabled selected>Selecione uma opção</option>
+            <option value="Sim, estarei lá!">Sim, estarei lá!</option>
+            <option value="Infelizmente não vou conseguir ir.">Infelizmente não vou conseguir ir.</option>
+          </select>
+          <button type="submit" class="rsvp-button">CONFIRMAR PRESENÇA <span>↗</span></button>
+          <p class="form-note" id="form-note">A confirmação será preparada para envio pelo WhatsApp.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-top"><span>MAVI'S 18TH</span><span>19 · 12 · 2026</span></div>
+    <p class="footer-script">a noite é nossa ♡</p>
+    <div class="footer-bottom"><span>MADE WITH LOVE</span><span>SEE YOU THERE!</span></div>
+  </footer>
+  <script>
+const WHATSAPP_NUMBER = "5584998320678";
+
+const eventDate = new Date("2026-12-19T19:00:00-03:00").getTime();
+const countdownEls = {
+  days: document.getElementById("days"),
+  hours: document.getElementById("hours"),
+  minutes: document.getElementById("minutes"),
+  seconds: document.getElementById("seconds")
+};
+
+function updateCountdown() {
+  const now = Date.now();
+  let distance = Math.max(0, eventDate - now);
+  const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+  distance %= 1000 * 60 * 60 * 24;
+  const hours = Math.floor(distance / (1000 * 60 * 60));
+  distance %= 1000 * 60 * 60;
+  const minutes = Math.floor(distance / (1000 * 60));
+  const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+  countdownEls.days.textContent = String(days).padStart(2, "0");
+  countdownEls.hours.textContent = String(hours).padStart(2, "0");
+  countdownEls.minutes.textContent = String(minutes).padStart(2, "0");
+  countdownEls.seconds.textContent = String(seconds).padStart(2, "0");
+}
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+document.getElementById("rsvp-form").addEventListener("submit", (event) => {
+  event.preventDefault();
+  const name = document.getElementById("guest-name").value.trim();
+  const status = document.getElementById("guest-status").value;
+  const note = document.getElementById("form-note");
+
+  if (!name || !status) return;
+
+  const message = `Oi, Mavi! Aqui é ${name}. ${status}`;
+  if (!WHATSAPP_NUMBER) {
+    note.textContent = "Para ativar o envio, adicione seu número de WhatsApp no início do arquivo script.js.";
+    return;
+  }
+
+  const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+  window.open(url, "_blank", "noopener,noreferrer");
+});
+  </script>
+</body>
+</html>
